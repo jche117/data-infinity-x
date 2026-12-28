@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog &amp; Insights — Software Architecture, SaaS &amp; Data | Data Infinity X</title>
+  <meta name="description" content="Practical articles from Data Infinity X on software architecture, SaaS platforms, data and AI for Australian small and medium businesses — starting with a three-layer approach that avoids vendor lock-in and costly rewrites." />
+  <link rel="canonical" href="https://datainfinityx.com/blog/" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b1220" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Data Infinity X" />
+  <meta property="og:locale" content="en_AU" />
+  <meta property="og:title" content="Blog &amp; Insights — Software Architecture, SaaS &amp; Data | Data Infinity X" />
+  <meta property="og:description" content="Practical articles from Data Infinity X on software architecture, SaaS platforms, data and AI for Australian small and medium businesses — starting with a three-layer approach that avoids vendor lock-in and costly rewrites." />
+  <meta property="og:url" content="https://datainfinityx.com/blog/" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Blog &amp; Insights — Software Architecture, SaaS &amp; Data | Data Infinity X" />
+  <meta name="twitter:description" content="Practical articles from Data Infinity X on software architecture, SaaS platforms, data and AI for Australian small and medium businesses — starting with a three-layer approach that avoids vendor lock-in and costly rewrites." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Cpath d='M14 32c0-8 6-12 11-12s8 5 12 12 7 12 12 12 11-4 11-12-6-12-11-12-8 5-12 12-7 12-12 12-11-4-11-12z' fill='none' stroke='%2322d3ee' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://datainfinityx.com/#organization",
+      "name": "Data Infinity X",
+      "legalName": "Data Infinity X Pty Ltd",
+      "url": "https://datainfinityx.com/",
+      "email": "jason@datainfinityx.com",
+      "telephone": "+61 432 189 516",
+      "address": {
+        "@type": "PostalAddress",
+        "addressRegion": "QLD",
+        "addressCountry": "AU"
+      }
+    },
+    {
+      "@type": "Blog",
+      "@id": "https://datainfinityx.com/blog/#blog",
+      "name": "Data Infinity X Blog & Insights",
+      "description": "Practical articles from Data Infinity X on software architecture, SaaS platforms, data and AI for Australian small and medium businesses.",
+      "url": "https://datainfinityx.com/blog/",
+      "inLanguage": "en-AU",
+      "publisher": {
+        "@id": "https://datainfinityx.com/#organization"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "@id": "https://datainfinityx.com/blog/three-layer-architecture-smb-software.html#article",
+          "headline": "Why Most SMBs Shouldn’t Build Software From Scratch — or Settle for Rigid SaaS",
+          "description": "A practical three-layer architecture for getting enterprise-grade systems without vendor lock-in or a six-figure rewrite.",
+          "url": "https://datainfinityx.com/blog/three-layer-architecture-smb-software.html",
+          "datePublished": "2026-12-28",
+          "author": {
+            "@type": "Organization",
+            "name": "Data Infinity X",
+            "url": "https://datainfinityx.com/"
+          },
+          "keywords": [
+            "Software Architecture",
+            "SaaS",
+            "Small Business"
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://datainfinityx.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://datainfinityx.com/blog/"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="/" aria-label="Data Infinity X home">
+        <svg class="logo-mark" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#111c31" />
+          <path d="M14 32c0-8 6-12 11-12s8 5 12 12 7 12 12 12 11-4 11-12-6-12-11-12-8 5-12 12-7 12-12 12-11-4-11-12z" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" />
+        </svg>
+        <span class="logo-text">Data Infinity <span class="logo-x">X</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/services/fabric-power-bi.html">Fabric &amp; Power BI</a>
+        <a href="/services/saas-integration.html">SaaS &amp; Noggin integration</a>
+        <a href="/services/custom-apps-ai.html">Custom apps &amp; AI</a>
+        <a href="/blog/" aria-current="page">Blog</a>
+        <a class="btn btn-sm btn-primary" href="#contact">Book a chat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero landing-hero blog-hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container landing-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Blog</span>
+        </nav>
+        <p class="eyebrow">Blog · Insights</p>
+        <h1>Practical ideas for <span class="gradient-text">better business systems</span></h1>
+        <p class="hero-lead">Articles from Data Infinity X on software architecture, SaaS platforms, data and AI — written for owners and operations leaders at Australian small and medium businesses who want enterprise-grade systems without lock-in or runaway cost.</p>
+      </div>
+    </section>
+
+    <!-- Articles -->
+    <section class="section section-alt blog-list-section" id="articles" aria-labelledby="articles-heading">
+      <div class="container">
+        <h2 id="articles-heading" class="skip-heading" hidden>Latest articles</h2>
+        <div class="blog-list">
+          <article class="card post-card">
+            <p class="post-meta">
+              <time datetime="2026-12-28">28 December 2026</time>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>3 min read</span>
+            </p>
+            <h2><a href="/blog/three-layer-architecture-smb-software.html">Why Most SMBs Shouldn’t Build Software From Scratch — or Settle for Rigid SaaS</a></h2>
+            <p class="post-subtitle">A practical three-layer architecture for getting enterprise-grade systems without vendor lock-in or a six-figure rewrite.</p>
+            <p class="post-excerpt">Growing businesses often feel forced to choose between rigid off-the-shelf SaaS and an expensive custom rewrite. Here’s a safer middle path: a mature SaaS backbone, lightweight API-connected apps in the middle, and bespoke code only where performance truly matters.</p>
+            <ul class="post-tags" aria-label="Tags">
+              <li>Software Architecture</li>
+              <li>SaaS</li>
+              <li>Small Business</li>
+            </ul>
+            <a class="solution-more" href="/blog/three-layer-architecture-smb-software.html">Read the article <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-cta" id="contact">
+      <div class="container cta-inner">
+        <p class="eyebrow">Next step</p>
+        <h2>Talk through the right architecture for your business</h2>
+        <p class="section-lead">Tell us which systems you use today and where they fall short. We’ll suggest a practical first step — often a short prototype sprint that shows you a working solution within days.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary btn-lg" href="mailto:jason@datainfinityx.com?subject=Blog%20enquiry%20%E2%80%94%20Data%20Infinity%20X">Email jason@datainfinityx.com</a>
+          <a class="btn btn-ghost btn-lg" href="mailto:info@datainfinityx.com?subject=Blog%20enquiry%20%E2%80%94%20Data%20Infinity%20X">Email info@datainfinityx.com</a>
+        </div>
+        <ul class="contact-list">
+          <li><span>Email</span><a href="mailto:jason@datainfinityx.com">jason@datainfinityx.com</a></li>
+          <li><span>Company</span><a href="mailto:info@datainfinityx.com">info@datainfinityx.com</a></li>
+          <li><span>Phone</span><a href="tel:+61432189516">+61 432 189 516</a></li>
+          <li><span>Location</span>Brisbane &amp; Gold Coast, QLD · Australia-wide</li>
+        </ul>
+        <p class="legal-name">Data Infinity X Pty Ltd · ABN 83 670 015 933 · <a href="/">datainfinityx.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="logo-mark small" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#111c31" />
+          <path d="M14 32c0-8 6-12 11-12s8 5 12 12 7 12 12 12 11-4 11-12-6-12-11-12-8 5-12 12-7 12-12 12-11-4-11-12z" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" />
+        </svg>
+        <span>Data Infinity X Pty Ltd</span>
+      </div>
+      <nav class="footer-links" aria-label="Specialist services">
+        <a href="/">Home</a>
+        <a href="/services/fabric-power-bi.html">Fabric &amp; Power BI</a>
+        <a href="/services/saas-integration.html">SaaS &amp; Noggin integration</a>
+        <a href="/services/custom-apps-ai.html">Custom apps &amp; AI</a>
+        <a href="/blog/">Blog</a>
+      </nav>
+      <p class="footer-meta">Tailored business platforms · Financial &amp; payments solutions · AI-accelerated rapid prototypes<br />Brisbane &amp; Gold Coast, Queensland · ABN 83 670 015 933<br /><a href="mailto:jason@datainfinityx.com">jason@datainfinityx.com</a> · <a href="mailto:info@datainfinityx.com">info@datainfinityx.com</a> · <a href="tel:+61432189516">+61 432 189 516</a></p>
+      <p class="footer-copy">&copy; <span id="year">2026</span> Data Infinity X Pty Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+</html>
