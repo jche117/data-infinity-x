@@ -515,6 +515,9 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 /* Cards */
 .card-grid { display: grid; gap: 1.25rem; }
 .card-grid.two { grid-template-columns: repeat(2, 1fr); }
+.card-grid.three { grid-template-columns: repeat(3, 1fr); }
+.arch-block { margin-top: 4rem; padding-top: 3.5rem; border-top: 1px solid var(--border); }
+.card a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .card {
   padding: 1.75rem;
   border-radius: var(--radius);
@@ -929,7 +932,7 @@ h3 { font-size: 1.2rem; font-weight: 600; }
   .site-nav.open { display: flex; }
   .site-nav a { padding: 0.75rem 0.25rem; font-size: 1rem; }
   .site-nav a.btn { margin-top: 0.5rem; padding: 0.75rem 1rem; }
-  .card-grid.two, .cases, .method-benefits { grid-template-columns: 1fr; }
+  .card-grid.two, .card-grid.three, .cases, .method-benefits { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 560px) {
