@@ -560,6 +560,86 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 }
 
 /* Pricing */
+.demo-callout {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 1.4rem;
+  margin-bottom: 1.5rem;
+  padding: 1.5rem 1.75rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(34, 211, 238, 0.35);
+  background:
+    radial-gradient(ellipse at 0% 50%, rgba(34, 211, 238, 0.14), transparent 55%),
+    linear-gradient(120deg, rgba(59, 130, 246, 0.08), var(--bg-card));
+}
+.demo-icon {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: var(--accent-soft);
+  border: 1px solid rgba(34, 211, 238, 0.25);
+}
+.demo-icon svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.demo-copy h3 { margin: 0.35rem 0 0.3rem; font-size: 1.35rem; }
+.demo-copy p { margin: 0; color: var(--text-muted); }
+.demo-action {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+}
+.demo-price {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--accent);
+}
+.price .price-gst {
+  display: block;
+  margin: 0.2rem 0 0;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--text-dim);
+  vertical-align: middle;
+}
+.credit-badge {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin: -0.3rem 0 1.2rem;
+  padding: 0.7rem 0.85rem;
+  border-radius: 10px;
+  border: 1px solid rgba(52, 211, 153, 0.3);
+  background: rgba(52, 211, 153, 0.08);
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+.credit-badge strong { color: #6ee7b7; }
+.credit-badge svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  margin-top: 0.15rem;
+  fill: none;
+  stroke: #6ee7b7;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .pricing-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -669,18 +749,49 @@ h3 { font-size: 1.2rem; font-weight: 600; }
   background: linear-gradient(170deg, #14213a, var(--bg-card));
   text-align: center;
 }
-.avatar {
-  width: 88px;
-  height: 88px;
-  margin: 0 auto 1.1rem;
+/* Portrait frame: holds the JC monogram now; swap in <img src="assets/jason-chen.jpg"> later. */
+.founder-portrait {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  margin: 0 0 1.3rem;
+  border-radius: 14px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(34, 211, 238, 0.22);
+  background:
+    radial-gradient(circle at 50% 38%, rgba(34, 211, 238, 0.18), transparent 60%),
+    linear-gradient(165deg, #16243f, #0e182b);
+  box-shadow: inset 0 0 0 6px rgba(11, 18, 32, 0.35), 0 14px 34px rgba(0, 0, 0, 0.3);
+}
+.founder-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 9px;
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  pointer-events: none;
+}
+.founder-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+.founder-monogram {
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
   display: grid;
   place-items: center;
-  font-size: 1.7rem;
+  font-size: 2rem;
   font-weight: 700;
+  letter-spacing: 0.02em;
   color: #04111f;
   background: linear-gradient(135deg, #22d3ee, #3b82f6);
-  box-shadow: 0 0 0 6px rgba(34, 211, 238, 0.1);
+  box-shadow: 0 0 0 8px rgba(34, 211, 238, 0.1), 0 12px 30px rgba(34, 211, 238, 0.2);
 }
 .founder-card h3 { font-size: 1.25rem; }
 .founder-role { margin: 0.3rem 0 1.2rem; color: var(--text-muted); }
@@ -793,6 +904,8 @@ h3 { font-size: 1.2rem; font-weight: 600; }
   .hero-stats { grid-template-columns: repeat(2, 1fr); }
   .timeline { grid-template-columns: repeat(2, 1fr); }
   .pricing-grid { grid-template-columns: 1fr; max-width: 520px; margin-inline: auto; }
+  .demo-callout { grid-template-columns: auto 1fr; }
+  .demo-action { grid-column: 1 / -1; justify-content: space-between; }
   .founder-inner { grid-template-columns: 1fr; gap: 2rem; }
   .founder-card { max-width: 360px; }
 }
@@ -828,6 +941,8 @@ h3 { font-size: 1.2rem; font-weight: 600; }
   .mock-body { grid-template-columns: 40px 1fr; }
   .mock-badge { left: 8px; }
   .footer-inner { flex-direction: column; text-align: center; }
+  .demo-callout { grid-template-columns: 1fr; padding: 1.3rem; }
+  .demo-action { flex-direction: column; align-items: stretch; gap: 0.7rem; text-align: center; }
 }
 
 @media (prefers-reduced-motion: reduce) {
