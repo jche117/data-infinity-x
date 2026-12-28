@@ -827,7 +827,9 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 }
 .team-member-copy h3 { font-size: 1.2rem; margin: 0; }
 .team-member-copy .team-member-role { margin: 0.25rem 0 0.65rem; color: var(--accent); font-size: 0.94rem; font-weight: 500; }
-.team-member-copy p:last-child { margin: 0; color: var(--text-muted); font-size: 0.96rem; max-width: 62ch; }
+.team-member-copy p { margin: 0; color: var(--text-muted); font-size: 0.96rem; max-width: 62ch; }
+.team-member-copy .team-member-qual { margin-top: 0.65rem; font-size: 0.9rem; color: var(--text); }
+.team-member-copy .team-member-qual strong { color: var(--text); font-weight: 600; }
 .linkedin-link {
   display: inline-flex;
   align-items: center;
