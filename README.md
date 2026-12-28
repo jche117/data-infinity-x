@@ -47,7 +47,7 @@ Then visit `http://localhost:8080`.
 
 | Item | Value |
 |------|-------|
-| Email | `jiazhen.chen@gmail.com` (primary), `hello@datainfinityx.com.au` (company address from the previous site) |
+| Email | `jason@datainfinityx.com` (primary), `info@datainfinityx.com` (company alias) |
 | Phone | `+61 432 189 516` (`tel:+61432189516`) |
 | LinkedIn | <https://www.linkedin.com/in/jason-chen-2815358b/> |
 | ABN | 83 670 015 933 |
