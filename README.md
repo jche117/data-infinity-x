@@ -1,11 +1,26 @@
 # Data Infinity X — company website
 
-Static website for **Data Infinity X Pty Ltd**, a private AI consulting company focused on Brisbane and the Gold Coast.
+Static website for **Data Infinity X Pty Ltd** (ABN 83 670 015 933), Brisbane & Gold Coast, Queensland — serving organisations Australia-wide.
+
+**Positioning:** Tailored business platforms, financial & payments solutions, and AI-accelerated rapid prototyping for Australian SMBs and organisations.
+
+Live site: <https://jche117.github.io/data-infinity-x/>
+
+## Pages & sections
+
+- **Hero** — new positioning and call to action for a rapid prototype sprint
+- **Approach** (`#method`) — signature AI-accelerated rapid runnable prototype methodology, with an interactive comparison against traditional delivery
+- **Services** (`#services`) — tailored operational & enterprise platforms; financial & payments solutions; data, analytics & cloud integration; AI-accelerated rapid prototyping
+- **Engagement** (`#pricing`) — three-step indicative pricing: Rapid Prototype Sprint, Modular Platform Build, Ongoing Care & Evolution
+- **Track record** (`#track-record`) — founder & principal track record: SES Queensland, Marine Rescue Queensland / QPS, The Salvation Army (Australia), DBS Bank & ANZ
+- **Founder** (`#founder`) — Jason (Jiazhen) Chen, Principal Consultant & Founder
+- **Contact** (`#contact`) — discovery chat / prototype sprint enquiry
 
 ## Stack
 
-- Plain HTML, CSS, and JavaScript (no build step)
-- Suitable for **GitHub Pages**
+- Plain HTML, CSS, and JavaScript (no build step, no framework)
+- Google Fonts (Inter, JetBrains Mono) is the only external asset
+- Suitable for **GitHub Pages** (deployed from `main`, root folder)
 
 ## Local preview
 
@@ -23,23 +38,26 @@ Then visit `http://localhost:8080`.
 
 ## Deploy with GitHub Pages
 
-1. Create a new GitHub repository (public for free Pages, or private with a paid plan).
-2. Push this folder as the repo root (or use a `/docs` folder if you prefer).
-3. In the repo: **Settings → Pages → Build and deployment**.
-4. Set **Source** to **Deploy from a branch**.
-5. Choose branch `main` (or `master`) and folder `/ (root)`.
-6. Save. After a minute or two, the site will be at:
+1. Push to the `main` branch (repository root).
+2. In the repo: **Settings → Pages → Build and deployment**.
+3. Source: **Deploy from a branch**, branch `main`, folder `/ (root)`.
+4. The site is published at `https://jche117.github.io/data-infinity-x/`.
 
-   `https://<your-username>.github.io/<repo-name>/`
+## Contact details used on the site
 
-Optional: add a custom domain under **Pages → Custom domain**.
+| Item | Value |
+|------|-------|
+| Email | `jiazhen.chen@gmail.com` (primary), `hello@datainfinityx.com.au` (company address from the previous site) |
+| LinkedIn | <https://www.linkedin.com/in/jason-chen-2815358b/> |
+| ABN | 83 670 015 933 |
+| Location | Brisbane & Gold Coast, Queensland |
 
-## Customise before launch
+## Customise
 
 | Item | Where |
-|------|--------|
-| Contact email | `index.html` — `mailto:` link in the Contact section |
-| Company legal details | Footer and contact section |
+|------|-------|
+| Contact email | `index.html` — `mailto:` links in the hero, pricing and contact sections |
+| Pricing | `index.html` — `#pricing` section |
 | Brand colours | `styles.css` — CSS variables under `:root` |
 
 ## Licence
