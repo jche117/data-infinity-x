@@ -811,6 +811,7 @@ h3 { font-size: 1.2rem; font-weight: 600; }
 }
 .team-member-portrait {
   width: 112px;
+  max-width: 100%;
   aspect-ratio: 4 / 5;
   border-radius: 12px;
   overflow: hidden;
@@ -940,8 +941,20 @@ h3 { font-size: 1.2rem; font-weight: 600; }
   .demo-action { grid-column: 1 / -1; justify-content: space-between; }
   .founder-inner { grid-template-columns: 1fr; gap: 2rem; }
   .founder-card { max-width: 360px; }
-  .team-member-card { grid-template-columns: 96px 1fr; gap: 1.2rem; padding: 1.25rem; }
-  .team-member-portrait { width: 96px; }
+  .team-member-card {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    max-width: 360px;
+    gap: 1.2rem;
+    padding: 1.75rem 1.5rem;
+  }
+  .team-member-portrait {
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
 }
 
 @media (max-width: 820px) {
